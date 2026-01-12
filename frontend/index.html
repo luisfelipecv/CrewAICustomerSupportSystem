@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrewAI Support - Asistente Inteligente</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-container">
+                <div class="logo-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M16 4L4 10L16 16L28 10L16 4Z" fill="url(#gradient1)"/>
+                        <path d="M4 22L16 28L28 22L16 16L4 22Z" fill="url(#gradient2)"/>
+                        <defs>
+                            <linearGradient id="gradient1" x1="4" y1="4" x2="28" y2="16" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#667eea"/>
+                                <stop offset="1" stop-color="#764ba2"/>
+                            </linearGradient>
+                            <linearGradient id="gradient2" x1="4" y1="16" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#f093fb"/>
+                                <stop offset="1" stop-color="#f5576c"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <h1>CrewAI Support</h1>
+                    <p class="subtitle">Asistente Inteligente de Soporte</p>
+                </div>
+            </div>
+            <div class="status-indicator">
+                <div class="status-dot" id="statusDot"></div>
+                <span id="statusText">Listo</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Input Section -->
+            <section class="input-section">
+                <div class="card">
+                    <h2 class="section-title">
+                        <span class="icon">💬</span>
+                        Información de Contacto
+                    </h2>
+
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="customer">Empresa</label>
+                            <input
+                                type="text"
+                                id="customer"
+                                placeholder="Nombre de la empresa"
+                                class="input-field"
+                            />
+                        </div>
+
+                        <div class="form-group">
+                            <label for="person">Persona de Contacto</label>
+                            <input
+                                type="text"
+                                id="person"
+                                placeholder="Tu nombre"
+                                class="input-field"
+                            />
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inquiry">¿En qué podemos ayudarte?</label>
+                        <textarea
+                            id="inquiry"
+                            placeholder="Describe tu pregunta o problema con CrewAI..."
+                            rows="6"
+                            class="textarea-field"
+                        ></textarea>
+                    </div>
+
+                    <button id="submitBtn" class="submit-btn">
+                        <span class="btn-text">Obtener Soporte</span>
+                        <span class="btn-icon">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 10H16M16 10L12 6M16 10L12 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Response Section -->
+            <section class="response-section" id="responseSection" style="display: none;">
+                <div class="card response-card">
+                    <div class="response-header">
+                        <h2 class="section-title">
+                            <span class="icon">✨</span>
+                            Respuesta de Soporte
+                        </h2>
+                        <button id="clearBtn" class="clear-btn">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 4L4 12M4 4L12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Limpiar
+                        </button>
+                    </div>
+
+                    <div id="responseContent" class="response-content markdown-body"></div>
+                </div>
+            </section>
+
+            <!-- Loading Indicator -->
+            <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+                <div class="loading-spinner"></div>
+                <p class="loading-text">Procesando tu consulta...</p>
+                <p class="loading-subtext">Nuestro equipo de IA está trabajando en tu respuesta</p>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Powered by <strong>CrewAI</strong> • Flow IA 2026 Design</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
+
